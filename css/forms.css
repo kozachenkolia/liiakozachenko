@@ -1,0 +1,26 @@
+body{
+    background-color: pink;
+}
+p{
+    color: black;
+ font-size: 50px;
+ background-color: beige;
+}
+form{
+    font-size: 24px;
+    color: blueviolet;
+}
+input{
+    font-size: 24px;
+    color: darkmagenta;
+
+}
+.box{
+    width: 25px;
+    height: 25px;
+}
+.bth{
+    padding: 5px;
+    color: fuchsia;
+    font-size: 15;
+}
